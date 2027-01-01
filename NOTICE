@@ -1,0 +1,12 @@
+Witchcraft AI Mnemosyne
+=======================
+
+This package depends on and wraps mnemosyne-memory, distributed under the MIT License:
+
+  mnemosyne-memory, Copyright (c) 2026 Abdias J and contributors
+  https://github.com/mnemosyne-oss/mnemosyne
+
+The wrapper code in this package (the console entry point, packaging and metadata) is
+Copyright (c) 2026 Butterfly Kingdom NSW Pty Ltd (Witchcraft AI), also MIT licensed.
+
+This package does not modify the behaviour of the upstream engine.
