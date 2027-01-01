@@ -39,8 +39,8 @@ def test_remembers_and_recalls(server):
     server.stdin.flush()
 
     names = {t["name"] for t in call(server, "tools/list", msg_id=2)["tools"]}
-    remember = next(n for n in names if n.endswith("remember"))
-    recall = next(n for n in names if n.endswith("recall"))
+    remember, recall = "mnemosyne_remember", "mnemosyne_recall"
+    assert {remember, recall} <= names
 
     call(server, "tools/call", {"name": remember, "arguments": {"content": "The office plant is called Basil."}}, 3)
     found = call(server, "tools/call", {"name": recall, "arguments": {"query": "office plant"}}, 4)
